@@ -11,6 +11,7 @@ const projectsList = [
         "title": "Inglish cards",
         "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate maxime velit enim laudantium, laborum quidem porro dolorem expedita amet repellendus sit aperiam dicta dolore iure, eius maiores veritatis est magnam.",
         "url": "https://inglish-cards.vercel.app/",
+        "shadow": "shadow-[#FEDA64]"        
     },
     {
         "id": 2,
@@ -19,6 +20,7 @@ const projectsList = [
         "title": "Inglish cards",
         "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate maxime velit enim laudantium, laborum quidem porro dolorem expedita amet repellendus sit aperiam dicta dolore iure, eius maiores veritatis est magnam.",
         "url": "https://inglish-cards.vercel.app/",
+        "shadow": "shadow-[#FEDA64]"
     }
 ]
 
@@ -33,7 +35,7 @@ function Projects() {
           <div className="flex flex-col items-center justify-center gap-8 sm:flex-row">
             { projectsList.map( project => (
               <Card key={project.id} img={project.img} imgAlt={project.imgAlt} 
-              title={project.title} text={project.text} url={project.url} colorShadow ={project.colorShadow} /> )) }
+              title={project.title} text={project.text} url={project.url} shadow ={project.shadow} /> )) }
           </div>
         </div>
       </Container>

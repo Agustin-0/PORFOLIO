@@ -14,7 +14,7 @@ function NavbarMobile() {
   };
 
   return (
-    <div className="bg-lightmode-secundary dark:bg-darkmode-primary static">
+    <div className=" dark:bg-darkmode-primary static">
       {/* NavbarMobile MOVILE */}
       <div className="md:hidden">
         <div className="bg-lightmode-secundary dark:bg-darkmode-primary dark:text-darkText-primary" onClick={toggleMenu}>
@@ -25,7 +25,7 @@ function NavbarMobile() {
             ${isOpen ? "translate-x-0" : "-translate-x-full"}`}
         ></div>
         <div
-          className={`absolute z-10 top-0 right-0 h-screen w-1/2 bg-violet-600 
+          className={`absolute z-10 top-0 right-0 h-screen w-1/2 dark:bg-darkmode-primary bg-darkText-primary 
         transform transition-transform duration-300 ease-in-out
         ${isOpen ? "translate-x-0" : "translate-x-full"}`}
         >

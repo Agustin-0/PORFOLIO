@@ -4,15 +4,34 @@ import { AiOutlineMail } from "react-icons/ai";
 import ImgMorty from "../../assets/morty.jpg"
 import Section from "../layout/Section";
 import Container from "../layout/Container";
+import ContactLink from "../ui/ContactLink";
 
 function Presentation() {
-    const emailSubject = encodeURIComponent("Contacto desde tu pagina web")
-    const emailBody = encodeURIComponent("Hola Agustin te contacto de ...")
+    const buttonList = [
+        {
+            "id": 1,
+            "textContext": "GitHub",
+            "refHref": "https://github.com/Agustin-0",
+            "icon" : FaGithub
+        },
+        {
+            "id": 2,
+            "textContext": "Linkedin",
+            "refHref": "https://www.linkedin.com/in/agustin-undefined-532809421/",
+            "icon" : FaLinkedin
+        },
+        {
+            "id": 3,
+            "textContext": "Contacto",
+            "refHref": "mailto:tucorreo@gmail.com?subject=Contacto desde tu pagina web&body=Hola Agustin te contacto de ...",
+            "icon" : AiOutlineMail
+        }
+    ]
     return (
         <>
             <Section id="presentacion">
                 <Container>
-                    <div className="dark:bg-darkmode-secundary mt-10 md:mt-0 md:py-12 sm:pt-24">
+                    <div className="dark:bg-darkmode-secundary mt-10 md:mt-0 md:py-12 sm:pt-24 ">
                         <header className="flex flex-col-reverse gap-8 justify-center mb-16">
                             <div data-aos="fade-up">
                                 <h1 className="text-9xl dark:text-darkText-primary">
@@ -27,44 +46,11 @@ function Presentation() {
                         </p>
                         <nav className="pt-4" data-aos="fade-up">
                             <ul className="flex justify-items-start items-center flex-wrap gap-2">
-                                <li>
-                                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Agustin-0"
-                                    className="group flex items-center gap-1 border p-2 rounded-4xl text-lightText-primary border-lightText-primary hover:bg-darkmode-secundary
-                                     dark:text-darkText-primary dark:border-darkText-primary dark:hover:bg-lightmode-primary 
-                                    transition duration-300 sm:cursor-pointer">
-                                    <FaGithub className="text-lightText-primary group-hover:text-lightmode-primary size-8
-                                                 dark:text-darkText-primary dark:group-hover:text-lightText-primary" />
-                                    <span className="text-lightText-primary group-hover:text-lightmode-primary dark:text-darkText-primary dark:group-hover:text-lightText-primary">
-                                        GitHub
-                                    </span>
-                                    </a>
-                                </li>
-                                
-                                <li>
-                                    <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/agustin-undefined-532809421/"
-                                    className="group flex items-center gap-1 border p-2 rounded-4xl text-lightText-primary border-lightText-primary hover:bg-darkmode-secundary
-                                     dark:text-darkText-primary dark:border-darkText-primary dark:hover:bg-lightmode-primary 
-                                    transition duration-300 sm:cursor-pointer">
-                                    <FaLinkedin className="text-lightText-primary group-hover:text-lightmode-primary size-8
-                                                 dark:text-darkText-primary dark:group-hover:text-lightText-primary" />
-                                    <span className="text-lightText-primary group-hover:text-lightmode-primary dark:text-darkText-primary dark:group-hover:text-lightText-primary">
-                                        Linkedin
-                                    </span>
-                                    </a>
-                                </li>
-                                
-                                <li>
-                                    <a target="_blank" rel="noopener noreferrer" href={`mailto:tucorreo@gmail.com?subject=${emailSubject}&body=${emailBody}`}
-                                    className="group flex items-center gap-1 border p-2 rounded-4xl text-lightText-primary border-lightText-primary hover:bg-darkmode-secundary
-                                     dark:text-darkText-primary dark:border-darkText-primary dark:hover:bg-lightmode-primary 
-                                    transition duration-300 sm:cursor-pointer">
-                                    <AiOutlineMail className="text-lightText-primary group-hover:text-lightmode-primary size-8
-                                                 dark:text-darkText-primary dark:group-hover:text-lightText-primary" />
-                                    <span className="text-lightText-primary group-hover:text-lightmode-primary dark:text-darkText-primary dark:group-hover:text-lightText-primary">
-                                        Contacto
-                                    </span>
-                                    </a>
-                                </li>
+                                {buttonList.map((button) => (
+                                    <li>
+                                        <ContactLink  key={button.id} textContext={button.textContext} icon={button.icon} RefHref={button.refHref} />
+                                    </li>
+                                ))}
                             </ul>
                         </nav>
                     </div>
