@@ -5,7 +5,6 @@ import { useLanguageContext } from '@/hooks/LanguageProvider'
 
 function Projects() {
   const {projects} = useLanguageContext()
-  console.log(projects)
 
   return (
     <Section id="projects">

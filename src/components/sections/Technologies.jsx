@@ -31,7 +31,7 @@ export default function Technologies() {
                                     <svg className="size-12">
                                         <use href="sprite.svg#javascript"></use>
                                     </svg>
-                                    <span className="text-lightText-primary dark:text-darkText-primary">javacript</span>
+                                    <span className="text-lightText-primary dark:text-darkText-primary">javaScript</span>
                                 </li>
                                 <li>
                                     <svg className="size-12">
