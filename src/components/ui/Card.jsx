@@ -1,6 +1,6 @@
 import { FaArrowRight } from "react-icons/fa";
 
-function Card({img, imgAlt, title, text, url, shadow }) {
+function Card({img, imgAlt, title, text, url, shadow, link }) {
   return (
     <>
     <a href={url} target="_blank" rel="noopener noreferrer" className={`bg-lightmode-primary dark:bg-darkmode-primary hover:shadow-lg ${shadow} flex flex-col gap-6 rounded-3xl 
@@ -14,7 +14,7 @@ function Card({img, imgAlt, title, text, url, shadow }) {
         </div>
         <footer className='p-2.5 grow-2'>
             <div className='flex justify-end items-center gap-1 text-[#FEDA64]'>
-                <p>Continuar leyendo</p>
+                <p>{link}</p>
                 <FaArrowRight />
             </div>
         </footer>

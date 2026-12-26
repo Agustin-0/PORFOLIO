@@ -1,15 +1,18 @@
+import { useLanguageContext } from "@/hooks/LanguageProvider";
 import Container from "../layout/Container";
 import Section from "../layout/Section";
 
 export default function Technologies() {
+    const language = useLanguageContext()
+    const technologies = language.technologies
     return (
         <>
-            <Section id="tecnologias">
+            <Section id="technologies">
                 <Container>
                     <div data-aos="fade-up" className="flex flex-col items-center gap-8 text-center">
-                        <h2 className="text-4xl text-darkText-primary">Tecnologías</h2>
+                        <h2 className="text-4xl text-darkText-primary">{technologies.technologies}</h2>
                         <div className="">
-                            <h3 className="text-lightText-primary dark:text-darkText-primary">FrontEnd</h3>
+                            <h3 className="text-lightText-primary dark:text-darkText-primary">{technologies.frontend}</h3>
                             <ul className="flex justify-center gap-4 flex-wrap text-center  
                             py-3 px-4 rounded-3xl inset-shadow-sm inset-shadow-zinc-950 dark:border-darkmode-primary bg-lightmode-primary dark:bg-darkmode-primary">
                                 <li>
@@ -52,7 +55,7 @@ export default function Technologies() {
                         </div>
                         <div className="flex flex-col sm:flex-row gap-8">
                             <div>
-                                <h3 className="text-lightText-primary dark:text-darkText-primary">Herramientas</h3>
+                                <h3 className="text-lightText-primary dark:text-darkText-primary">{technologies.tools}</h3>
                                 <ul className="flex justify-center gap-4 flex-wrap text-center  
                             py-3 px-4 rounded-3xl inset-shadow-sm inset-shadow-zinc-950 dark:border-darkmode-primary bg-lightmode-primary dark:bg-darkmode-primary">
                                     <li>
@@ -82,7 +85,7 @@ export default function Technologies() {
                                 </ul>
                             </div>
                             <div>
-                                <h3 className="text-lightText-primary dark:text-darkText-primary">Aprendiendo</h3>
+                                <h3 className="text-lightText-primary dark:text-darkText-primary">{technologies.learning}</h3>
                                 <ul className="flex justify-center items-center gap-4 flex-wrap
                                     py-3 px-4 rounded-3xl inset-shadow-sm inset-shadow-zinc-950 dark:border-darkmode-primary bg-lightmode-primary dark:bg-darkmode-primary">
                                     <li>

@@ -4,16 +4,19 @@ import Experiencia from './components/sections/Experience';
 import Projects from './components/sections/Projects';
 import Technologies from './components/sections/Technologies';
 import Footer from './components/layout/Footer';
+import { LanguageProvider } from './hooks/LanguageProvider';
 
 function App() {
   return (
     <>
-      <Header />
-      <Presentation />
-      <Experiencia />
-      <Projects />
-      <Technologies />
-      <Footer />
+      <LanguageProvider>
+        <Header />
+        <Presentation />
+        <Experiencia />
+        <Projects />
+        <Technologies />
+        <Footer />
+      </LanguageProvider>
     </>
   )
 }
